@@ -6,6 +6,10 @@ export default function Contact() {
       <Container>
         <h2 className="fw-bold">Contact</h2>
         <p className="text-muted">
+          Feel free to reach out if you’d like me to work with you, need a project done, or even just want to say hi.
+        </p>
+
+        <p className="text-muted">
           Email: zakarieapdul@outlook.com
         </p>
 
